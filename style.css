@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 220px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px gray;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.card p {
+    color: green;
+    font-weight: bold;
+}
+.card desc{ 
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 400;
+    
+
+}
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.price {
+    color: green;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+#productDetails {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.details-card {
+    width: 500px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px gray;
+}
+
+.details-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.details-card h2 {
+    margin: 15px 0;
+}
+
+.details-card p {
+    margin: 8px 0;
+}
+.details-btn {
+    display: block;
+    width: 80%;
+    margin: 15px auto 0;
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.details-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
+}
+
+.details-btn:active {
+    transform: scale(0.95);
+}
